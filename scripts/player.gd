@@ -61,7 +61,7 @@ func _make_mobile_controls() -> void:
 				child.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
 				child.position.y += 15
 
-func _button(parent: Control, label: String, pos: Vector2, button_size: Vector2) -> Button:
+func _button(parent: Node, label: String, pos: Vector2, button_size: Vector2) -> Button:
 	var button := Button.new()
 	button.text = label
 	button.position = pos
