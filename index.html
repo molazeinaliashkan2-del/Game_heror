@@ -38,4 +38,5 @@ document.querySelectorAll('[data-move]').forEach(b=>{let k=b.dataset.move;b.addE
 addEventListener('keydown',e=>{keys[e.key]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();if(e.key==='e'||e.key==='E')document.getElementById('use').click()});addEventListener('keyup',e=>keys[e.key]=false);
 let drag=null;c.addEventListener('pointerdown',e=>{if(e.clientX>innerWidth*.35){drag={x:e.clientX,y:e.clientY};c.setPointerCapture(e.pointerId)}});c.addEventListener('pointermove',e=>{if(drag){player.a+=(e.clientX-drag.x)*.004;drag={x:e.clientX,y:e.clientY}}});c.addEventListener('pointerup',()=>drag=null);c.addEventListener('pointercancel',()=>drag=null);
 })();
-</script></body></html>
+</script><a href="./fc_mobile_style_upgrade.html" style="position:fixed;z-index:20;top:68px;right:14px;background:#1d6b43;color:white;padding:11px 16px;border:1px solid #ffffff66;border-radius:12px;text-decoration:none;font: bold 14px Tahoma;box-shadow:0 4px 18px #0009">⚽ بازی فوتبال</a>
+</body></html>
