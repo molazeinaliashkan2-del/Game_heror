@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'fc_mobile_style_upgrade.html'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
